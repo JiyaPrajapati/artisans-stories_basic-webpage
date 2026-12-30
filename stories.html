@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Storytelling Portal</title>
+    <link rel="stylesheet" href="stories.css">
+</head>
+<body>
+    <header>
+        <h1>Artisians Stories</h1>
+    </header>
+    <br>
+    <h3>Channapatna Handicrafts</h3>
+       <div id="content"> 
+        <img src="art.jpg" >    
+       <pre>
+        Artisans employed at Channapatna Handicrafts hand make wooden products using a 
+        more than 200-year-old craft tradition unique to Channapatna in southern India. 
+        The hale wood used is unique to the area. Each product is dyed with natural, 
+        nontoxic vegetable dyes. This craft was handed down by generations and was in  
+        danger of dying out because people had to move to larger cities to care for 
+        their families. Through its partnership with WorldCrafts, Channapatna Handicrafts
+         is reviving the craft while they improve the lives of the artisans and their 
+         families by creating employment opportunities in their community.</pre>
+       </div>
+       <br>
+    <h3>ConneXions</h3>
+       <div id="content1"> 
+        <img src="art1.jpg">    
+       <pre>
+        In cities such as Kolkata (Calcutta), India, many women live in traditional 
+        patriarchal communities and are not allowed to work outside their homes. 
+        ConneXions offers these women the opportunity to collect the raw materials 
+        for their quilts and scarves and take them home to produce. This opportunity 
+        to work from home and earn a living wage opens the door to economic empowerment 
+        for the artisans. With the income received through their employment with ConneXions, 
+        the artisans are able to increase the educational opportunities for their children 
+        (especially their daughters) as well as help their families survive setbacks, part-
+        icularly when illness or unemployment strikes.</pre>
+       </div>
+    <!-- Submit Story Form -->
+    <section id="submit-form">
+        <h2>Share Your Story</h2>
+        <form id="storyForm">
+            <!-- Assuming you already have your textarea for the story content here -->
+            <textarea id="storyContent" placeholder="Write your story here..."></textarea>
+            <!-- Image upload input -->
+            <input type="file" id="storyImage" accept="image/*">
+            <button type="submit">Add Story</button>
+        </form>
+        
+    </section>
+
+    <!-- Display Stories -->
+    <section id="stories">
+        <h2>Read Others Story</h2>
+        <div id="storyList">
+            <!-- Stories will appear here -->
+        </div>
+    </section>
+
+    <script src="stories.js"></script>
+</body>
+</html>
