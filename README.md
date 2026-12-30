@@ -20,6 +20,3 @@ To celebrate local artisans, preserve traditional craftsmanship, and provide a p
 - Add Story submission form
 - Explore and read more artisan stories
 - Store submitted stories online
-
-## Author
-B.Tech CSE (AI) Student
